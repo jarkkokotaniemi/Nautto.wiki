@@ -4,4 +4,4 @@
 |**Project Title** |Nautto|                       
 |Author 1 name|Jarkko Kotaniemi|                 
 |Author 2 name|Vili Tiinanen|                           
-|Evaluation mode |Deadline|                   
+|Evaluation mode |6 deliverables|                   
