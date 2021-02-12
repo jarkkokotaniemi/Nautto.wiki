@@ -241,16 +241,17 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2:
 
-[Big Commerce Widgets API](https://developer.bigcommerce.com/api-reference/store-management/widgets) is an API to create widgets based on templates. It is a CRUD REST-type API. 
+[Big Commerce Widgets API](https://developer.bigcommerce.com/api-reference/store-management/widgets) is an API to create widgets based on templates in Big Commerce based environment. The content can consist of HTML, CSS, and JavaScript. The Widgets API supports various content types, such as YouTube videos, image sliders, and chat apps.
+
+It is a CRUD REST-type API. The widgets can be accessed with URIs and they can be created, retrieved, edited or deleted.
 
 ![widgets api](https://github.com/jarkkokotaniemi/Nautto/blob/main/images/Sieppaa.PNG)
+
+A Big Commerce store client gets regions and other widget resources from the API. According to these the widgets are then placed to the regions based to the resources provided. The widgets can be edited with any REST client. 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|RESTful API description|Jarkko Kotaniemi|5 hours| 
+|RESTful API description|Vili Tiinanen|5 hours|
