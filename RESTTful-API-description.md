@@ -184,7 +184,16 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+A client working as info screen could use set of layouts to show pages to humans. The Set to be shown could be managed remotely and the infoscreen would have up to date "views" all the time.
+
+A client could use the widgets and layouts to make a webpage without any coding.
+
+The client could use the layout and widgets to shown advertisements. If the layouts would be in sets the client could play that set on certain interval. The advertisements could easily be replaced by updating asset through the API.
+
+The API could be used to serve dynamic HTML content to any client application.
+
+ 
 
 
 
