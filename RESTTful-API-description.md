@@ -145,6 +145,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+![concepts and relations](https://github.com/jarkkokotaniemi/Nautto/blob/main/images/nautto_concepts_and_relations.png)
+
 
 
 ## API uses
