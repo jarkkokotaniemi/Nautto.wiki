@@ -144,7 +144,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 :pencil2:
 The API permits only registered Users to create Sets, Layouts and Widgets. A Set can contain many Layouts. A Layout can contain many Widgets and their positions on the page. A Widget is the smallest concept and cannot be empty. It contains HTML in the content attribute and its type. All Sets, Layouts and Widgets contain the User that created them.
 
-![concepts and relations](https://github.com/jarkkokotaniemi/Nautto/blob/main/images/nautto_concepts_and_relations.png)
+![concepts and relations](https://github.com/jarkkokotaniemi/Nautto/blob/main/images/nautto_concepts_and_relations_v2.png)
 
 
 
