@@ -185,6 +185,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: 
+
 A client working as info screen could use set of layouts to show pages to humans. The Set to be shown could be managed remotely and the infoscreen would have up to date "views" all the time.
 
 A client could use the widgets and layouts to make a webpage without any coding.
