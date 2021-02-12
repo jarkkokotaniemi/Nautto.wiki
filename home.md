@@ -1,7 +1,7 @@
 |**Programmable Web Project** <br/>   *Spring 2021*||
 |:--------------------------------------: |:----| 
-|**10**|     |                        
-|**Nautto** |    |                       
-|Jarkko Kotaniemi|         |                 
-|Vili Tiinanen|         |                           
-|Evaluation mode |      |                   
+|**Group Number**|10|                        
+|**Project Title** |Nautto|                       
+|Author 1 name|Jarkko Kotaniemi|                 
+|Author 2 name|Vili Tiinanen|                           
+|Evaluation mode |Deadline|                   
