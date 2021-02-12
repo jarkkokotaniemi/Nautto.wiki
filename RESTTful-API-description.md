@@ -91,7 +91,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: 
+
+The Nautto Web API offers a way to manage HTML Widgets, that can be grouped in Layouts. Different layouts can be further grouped in to Sets. Creating a set removes the need to coordinate a list of layouts by the user. All the resources are protected with authentication. The resources are accessible only to the registered users.
+
+This is useful since it makes easy to implement HTML pages without really mastering the HTML layouting. Clients using this service can just use and edit ready made widgets to create a webpage. Client can request layouts or a set of layouts.
 
 ## Main concepts and relations
 ---
