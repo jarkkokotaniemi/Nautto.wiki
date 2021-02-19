@@ -120,14 +120,14 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Set|unique = true, nullable = false|primary key|
-|layouts|list<layout.id>||List of Layouts in the Set|||
+|layouts|string|36 characters|List of Layouts in the Set||foreign key, layout.id|
 |created_by|string|36 characters|The id of the user that created this Set|nullable = false|foreign key, user.id|
 
 **Layout:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Layout|unique = true, nullable = false|primary key|
-|widgets|list<widget.id>||List of Widgets in the Layout|||
+|widgets|string|36 characters|List of Widgets in the Layout||foreign key, widget.id|
 |created_by|string|36 characters|The id of the user that created this Layout|nullable = false|foreign key, user.id|
 
 **Widget:**
