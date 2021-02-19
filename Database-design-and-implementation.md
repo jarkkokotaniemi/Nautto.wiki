@@ -282,7 +282,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing report|Jarkko Kotaniemi|1.5 hours| 
-|||| 
+|Wrestling with db models|Vili Tiinanen|3 hours| 
 |||| 
 |||| 
 |||| 
