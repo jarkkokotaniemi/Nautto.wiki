@@ -116,12 +116,16 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |id|string|36 characters|The unique id of the user|unique = true, nullable = false|primary key| 
 |name|string|120 characters|The name of the user|nullable = false||
 
+The User model contains the registered users. It contains the bare minimum to function. The id must be unique and all the attributes cannot be null.
+
 **Set:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Set|unique = true, nullable = false|primary key|
 |layouts|string|36 characters|List of Layouts in the Set||foreign key, layout.id|
 |created_by|string|36 characters|The id of the user that created this Set|nullable = false|foreign key, user.id|
+
+The Set model contains the layouts of that set. The layouts attribute refers to layouts of the set and the created_by attribute refers to the user that created the set.
 
 **Layout:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -130,6 +134,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |widgets|string|36 characters|List of Widgets in the Layout||foreign key, widget.id|
 |created_by|string|36 characters|The id of the user that created this Layout|nullable = false|foreign key, user.id|
 
+The Layout model contains the widgets of that layout. The widgets attribute refers to the widgets contained in the layout and created_by refers to the user that created the layout.
+
 **Widget:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -137,6 +143,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |type|string||The type of widget|nullable = false||
 |content|string||The content of the widget in HTML|nullable = false||
 |created_by|string|36 characters|The id of the user that created this Widget|nullable = false|foreign key, user.id|
+
+The Widget model contains the type of the widget and its content as HTML. The created_by attribute refers to the user that created the widget.
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
