@@ -281,7 +281,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing report|Jarkko Kotaniemi|1.5 hours| 
 |||| 
 |||| 
 |||| 
