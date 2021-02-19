@@ -135,7 +135,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Layout|unique = true, nullable = false|primary key|
 |type|string||The type of widget|nullable = false||
-|content|HTML||The content of the widget|nullable = false||
+|content|string||The content of the widget in HTML|nullable = false||
 |created_by|string|36 characters|The id of the user that created this Widget|nullable = false|foreign key, user.id|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
