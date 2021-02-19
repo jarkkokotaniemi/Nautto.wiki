@@ -114,30 +114,29 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the user|unique = true, nullable = false|primary key| 
-|name|string|120 characters|The name of the user|nullable = false|| 
-||||||| 
+|name|string|120 characters|The name of the user|nullable = false||
 
 **Set:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Set|unique = true, nullable = false|primary key|
 |layouts|list<layout.id>||List of Layouts in the Set|||
-|created_by|string|36 characters|The id of the user that created this Set|unique = true, nullable = false||
+|created_by|string|36 characters|The id of the user that created this Set|nullable = false|foreign key, user.id|
 
 **Layout:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Layout|unique = true, nullable = false|primary key|
 |widgets|list<widget.id>||List of Widgets in the Layout|||
-|created_by|string|36 characters|The id of the user that created this Layout|unique = true, nullable = false||
+|created_by|string|36 characters|The id of the user that created this Layout|nullable = false|foreign key, user.id|
 
 **Widget:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|string|36 characters|The unique id of the Layout|unique = true, nullable = false|primary key|
 |type|string||The type of widget|nullable = false||
-|content|||The content of the widget|||
-|created_by|string|36 characters|The id of the user that created this Widget|unique = true, nullable = false||
+|content|HTML||The content of the widget|nullable = false||
+|created_by|string|36 characters|The id of the user that created this Widget|nullable = false|foreign key, user.id|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
