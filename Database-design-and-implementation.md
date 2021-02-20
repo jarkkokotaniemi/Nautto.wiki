@@ -306,5 +306,5 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |Writing report|Jarkko Kotaniemi|2 hours| 
 |Wrestling with db models|Vili Tiinanen|5 hours| 
 |Making tests|Vili Tiinanen|2 hours| 
-|||| 
+|Wrestling with version control|Jarkko Kotaniemi|1 hour| 
 |||| 
