@@ -116,7 +116,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |name|string|128 characters|The name of the user|nullable = False||
 |description|string|256 characters|Description of the user|nullable = True||
 
-The User model contains the registered users. It contains the bare minimum to function. The id must be unique and all the attributes cannot be null.
+The User model contains the registered users. It has the attributes for the Id, name and description. Description may be null.
 
 **Set:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -126,13 +126,15 @@ The User model contains the registered users. It contains the bare minimum to fu
 |description|string|256 characters|Description of the Set|nullable = True||
 |user_id|integer|positive|The id of the user that created this Set|nullable = False|foreign key, user.id|
 
-The Set 
+The Set model contains the set. It refers to any number of layouts through the set_layouts table. It has the attributes for the name of the set, its description and the user_id of the creator. Description may be null.
 
 **Set_layouts:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |set_id|integer|positive|Id of the Set||foreign key, set.id|
 |layout_id|integer|positive|Id of the Layout||foreign key, layout.id|
+
+The set_layouts table contains the relationships between Sets and Layouts.
 
 **Layout:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -142,13 +144,15 @@ The Set
 |description|string|256 characters|Description of the Layout|nullable = True||
 |created_by|integer|positive|The id of the user that created this Layout|nullable = False|foreign key, user.id|
 
-The Layout model contains the widgets of that layout. The widgets attribute refers to the widgets contained in the layout and created_by refers to the user that created the layout.
+The Layout model contains the Layout. It refers to any number of widgets in the layout_widgets table. It has the attributes for the name of the Layout, its description and the user_id of the creator. Description may be null.
 
 **Layout_widgets:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |layout_id|integer|positive|Id of the Layout||foreign key, layout.id|
 |widget_id|integer|positive|Id of the Widget||foreign key, widget.id|
+
+The layout_widgets table contains the relationships between Layouts and Widgets.
 
 **Widget:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -160,7 +164,7 @@ The Layout model contains the widgets of that layout. The widgets attribute refe
 |content|string|1024 characters|The content of the widget in HTML|nullable = False||
 |created_by|integer|positive|The id of the user that created this Widget|nullable = False|foreign key, user.id|
 
-The Widget model contains the type of the widget and its content as HTML. The created_by attribute refers to the user that created the widget.
+The Widget model contains widget. It has the attributes for the name of the Widget, its description, the type of Widget, the content of the Widget and the user_id of the creator. Description may be null. The type refers to what type of content it has e.g. HTML. The content then is the HTML code.
 
 :pencil2: 
 
