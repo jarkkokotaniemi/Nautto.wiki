@@ -109,7 +109,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-
 **User:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -127,7 +126,13 @@ The User model contains the registered users. It contains the bare minimum to fu
 |description|string|256 characters|Description of the Set|nullable = True||
 |user_id|integer|positive|The id of the user that created this Set|nullable = False|foreign key, user.id|
 
-The Set model contains the layouts of that set. The layouts attribute refers to layouts of the set and the created_by attribute refers to the user that created the set.
+The Set 
+
+**Set_layouts:**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|set_id|integer|positive|Id of the Set||foreign key, set.id|
+|layout_id|integer|positive|Id of the Layout||foreign key, layout.id|
 
 **Layout:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -138,6 +143,12 @@ The Set model contains the layouts of that set. The layouts attribute refers to 
 |created_by|integer|positive|The id of the user that created this Layout|nullable = False|foreign key, user.id|
 
 The Layout model contains the widgets of that layout. The widgets attribute refers to the widgets contained in the layout and created_by refers to the user that created the layout.
+
+**Layout_widgets:**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|layout_id|integer|positive|Id of the Layout||foreign key, layout.id|
+|widget_id|integer|positive|Id of the Widget||foreign key, widget.id|
 
 **Widget:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
