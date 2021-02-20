@@ -115,7 +115,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|positive|The unique id of the user|unique = true, nullable = False|primary key| 
 |name|string|128 characters|The name of the user|nullable = False||
-|description|string|256 characters|The name of the user|nullable = True||
+|description|string|256 characters|Description of the user|nullable = True||
 
 The User model contains the registered users. It contains the bare minimum to function. The id must be unique and all the attributes cannot be null.
 
@@ -123,9 +123,8 @@ The User model contains the registered users. It contains the bare minimum to fu
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|positive|The unique id of the Set|unique = True, nullable = False|primary key|
-|name|string|128 characters|The name of the user|nullable = False||
-|description|string|256 characters|The name of the user|nullable = True||
-|layouts|integer|positive|List of Layouts in the Set||foreign key, layout.id|
+|name|string|128 characters|The name of the Set|nullable = False||
+|description|string|256 characters|Description of the Set|nullable = True||
 |user_id|integer|positive|The id of the user that created this Set|nullable = False|foreign key, user.id|
 
 The Set model contains the layouts of that set. The layouts attribute refers to layouts of the set and the created_by attribute refers to the user that created the set.
@@ -134,9 +133,8 @@ The Set model contains the layouts of that set. The layouts attribute refers to 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|positive|The unique id of the Layout|unique = True, nullable = False|primary key|
-|name|string|128 characters|The name of the user|nullable = False||
-|description|string|256 characters|The name of the user|nullable = True||
-|widgets|integer|positive|List of Widgets in the Layout||foreign key, widget.id|
+|name|string|128 characters|The name of the Layout|nullable = False||
+|description|string|256 characters|Description of the Layout|nullable = True||
 |created_by|integer|positive|The id of the user that created this Layout|nullable = False|foreign key, user.id|
 
 The Layout model contains the widgets of that layout. The widgets attribute refers to the widgets contained in the layout and created_by refers to the user that created the layout.
@@ -145,8 +143,8 @@ The Layout model contains the widgets of that layout. The widgets attribute refe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|positive|The unique id of the Layout|unique = True, nullable = False|primary key|
-|name|string|128 characters|The name of the user|nullable = False||
-|description|string|256 characters|The name of the user|nullable = True||
+|name|string|128 characters|The name of the Widget|nullable = False||
+|description|string|256 characters|Description of the Widget|nullable = True||
 |type|string|64 characters|The type of widget|nullable = False||
 |content|string|1024 characters|The content of the widget in HTML|nullable = False||
 |created_by|integer|positive|The id of the user that created this Widget|nullable = False|foreign key, user.id|
