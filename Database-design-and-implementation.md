@@ -107,7 +107,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2:
 
 **User:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
