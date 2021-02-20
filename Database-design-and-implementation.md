@@ -157,11 +157,11 @@ The layout_widgets table contains the relationships between Layouts and Widgets.
 **Widget:**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|positive|The unique id of the Layout|unique = True, nullable = False|primary key|
+|id|integer|positive|The unique id of the Widget|unique = True, nullable = False|primary key|
 |name|string|128 characters|The name of the Widget|nullable = False||
 |description|string|256 characters|Description of the Widget|nullable = True||
-|type|string|64 characters|The type of widget|nullable = False||
-|content|string|1024 characters|The content of the widget in HTML|nullable = False||
+|type|string|64 characters|The type of Widget|nullable = False||
+|content|string|1024 characters|The content of the Widget in HTML|nullable = False||
 |created_by|integer|positive|The id of the user that created this Widget|nullable = False|foreign key, user.id|
 
 The Widget model contains widget. It has the attributes for the name of the Widget, its description, the type of Widget, the content of the Widget and the user_id of the creator. Description may be null. The type refers to what type of content it has e.g. HTML. The content then is the HTML code.
