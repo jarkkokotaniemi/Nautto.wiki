@@ -146,7 +146,9 @@ The Layout model contains the widgets of that layout. The widgets attribute refe
 
 The Widget model contains the type of the widget and its content as HTML. The created_by attribute refers to the user that created the widget.
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: 
+
+![database](https://github.com/jarkkokotaniemi/Nautto/blob/main/pictures/database_v2.png)
 
 ## Database implementation
 ---
