@@ -117,9 +117,19 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
+|Set collection|/api/sets/|Collection of sets|
+|Set item|/api/sets/{set}/|A specific set from the collection|
+|Layouts of a set|/api/sets/{set}/layouts/|The layouts of a specific set|
+|Layout collection|/api/layouts/|Collection of layouts|
+|Layout item|/api/layouts/{layout}/|A specific layout from the collection|
+|Widgets of a layout|/api/layouts/{layout}/widgets/|The widgets of a specific layout|
+|Widget collection|/api/widgets/|Collection of widgets|
+|Widget item|/api/widgets/{widget}/|A specific widget from the collection|
+|User collection|/api/users/|Collection of users|
+|User item|/api/users/{user}/|A specific user from the collection|
+|Sets of a user|/api/users/{user}/sets/|Sets made by a specific user|
+|Layouts of a user|/api/users/{user}/layout/|Layouts made by a specific user|
+|Widgets of a user|/api/users/{user}/widget/|Widgets made by a specific user|
 
 :pencil2: *Draw here your state machine diagram*
 
