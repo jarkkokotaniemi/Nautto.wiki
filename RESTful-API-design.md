@@ -183,7 +183,7 @@ ___
 |Widget item|X|X|||X| 
 |User collection|X|||X|| 
 |User item|X|X|||X| 
-|Sets of a user|X|||X|| 
+|Sets of a user|X||||| 
 |Layouts of a user|X||||| 
 |Widgets of a user|X||||| 
 
