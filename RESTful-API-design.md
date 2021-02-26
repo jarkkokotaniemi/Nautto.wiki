@@ -173,12 +173,19 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+|Set collection|X|||X|| 
+|Set item|X|X|||X| 
+|Layouts of a set|X|||X|| 
+|Layout collection|X|||X|| 
+|Layout item|X|X|||X| 
+|Widgets of a layout|X|||X|| 
+|Widget collection|X|||X|| 
+|Widget item|X|X|||X| 
+|User collection|X|||X|| 
+|User item|X|X|||X| 
+|Sets of a user|X|||X|| 
+|Layouts of a user|X||||| 
+|Widgets of a user|X||||| 
 
 
 ## API design
