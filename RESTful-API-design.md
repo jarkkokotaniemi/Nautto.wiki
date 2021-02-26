@@ -316,7 +316,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Figuring out resources|Jarkko Kotaniemi|1 hour| 
 |||| 
 |||| 
 |||| 
