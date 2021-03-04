@@ -321,6 +321,6 @@ You can get a maximum of 8.0 points in this section:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Figuring out resources|Jarkko Kotaniemi|1 hour| 
-|||| 
+|Creating state diagram|Jarkko Kotaniemi|1 hour| 
 |||| 
 |||| 
