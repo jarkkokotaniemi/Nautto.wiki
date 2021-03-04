@@ -131,7 +131,9 @@ You can get a maximum of 2.5 points after completing this section.
 |Layouts of a user|/api/users/{user}/layout/|Layouts made by a specific user|
 |Widgets of a user|/api/users/{user}/widget/|Widgets made by a specific user|
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2:
+
+![api state diagram](https://github.com/jarkkokotaniemi/Nautto/blob/main/pictures/nautto_api_state_diagram.png)
 
 
 
