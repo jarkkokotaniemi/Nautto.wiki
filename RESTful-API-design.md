@@ -133,7 +133,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2:
 
-![api state diagram](https://github.com/jarkkokotaniemi/Nautto/blob/main/pictures/nautto_api_state_diagram.png)
+![api state diagram](https://github.com/jarkkokotaniemi/Nautto/blob/main/pictures/nautto_api_state_diagram_v2.png)
 
 
 
