@@ -313,8 +313,9 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+All the resources in the API are clearly addressed and they all have a specific URI. The interface uses basic well defined methods to manipulate the resources. The API is stateless as the server does not hold any states. All the resources are connected with link relations. One can get to any resource from any other by following the links. The protocol semantics are clearly stated in the API documentation.
 
 
 ## Resources allocation
@@ -323,4 +324,4 @@ You can get a maximum of 8.0 points in this section:
 |Figuring out resources|Jarkko Kotaniemi|1 hour| 
 |Creating state diagram|Jarkko Kotaniemi|2 hours| 
 |Apiary Blueprint making|Vili Tiinanen|~6 hours| 
-|||| 
+|Writing report|Jarkko Kotaniemi|1 hour| 
