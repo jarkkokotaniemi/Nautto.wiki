@@ -315,7 +315,7 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2:
 
-All the resources in the API are clearly addressed and they all have a specific URI. The interface uses basic well defined methods to manipulate the resources. The API is stateless as the server does not hold any states. All the resources are connected with link relations. One can get to any resource from any other by following the links. The protocol semantics are clearly stated in the API documentation.
+All the resources in the API are clearly addressed and they all have a specific URI. The interface uses basic, well defined methods to manipulate the resources. The API is stateless as the server does not hold any states. All the resources are connected with link relations. One can get to any resource from any other by following the links. The protocol semantics are clearly stated in the API documentation.
 
 
 ## Resources allocation
