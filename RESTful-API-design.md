@@ -118,11 +118,9 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Set collection|/api/sets/|Collection of sets|
-|Set item|/api/sets/{set}/|A specific set from the collection|
-|Layouts of a set|/api/sets/{set}/layouts/|The layouts of a specific set|
+|Set item|/api/sets/{set}/|A specific set from the collection, includes the layouts as items|
 |Layout collection|/api/layouts/|Collection of layouts|
-|Layout item|/api/layouts/{layout}/|A specific layout from the collection|
-|Widgets of a layout|/api/layouts/{layout}/widgets/|The widgets of a specific layout|
+|Layout item|/api/layouts/{layout}/|A specific layout from the collection, includes the widgets as items|
 |Widget collection|/api/widgets/|Collection of widgets|
 |Widget item|/api/widgets/{widget}/|A specific widget from the collection|
 |User collection|/api/users/|Collection of users|
@@ -133,7 +131,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2:
 
-![api state diagram](https://github.com/jarkkokotaniemi/Nautto/blob/main/pictures/nautto_api_state_diagram_v3.png)
+![api state diagram](https://github.com/jarkkokotaniemi/Nautto/blob/main/pictures/nautto_api_state_diagram_v4.png)
 
 
 
@@ -177,10 +175,8 @@ ___
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Set collection|X||||| 
 |Set item|X|X|||X| 
-|Layouts of a set|X|||X|| 
 |Layout collection|X||||| 
-|Layout item|X|X|||X| 
-|Widgets of a layout|X|||X|| 
+|Layout item|X|X|||X|  
 |Widget collection|X||||| 
 |Widget item|X|X|||X| 
 |User collection|X|||X|| 
