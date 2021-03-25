@@ -175,19 +175,19 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Set collection|X|||X|| 
+|Set collection|X||||| 
 |Set item|X|X|||X| 
 |Layouts of a set|X|||X|| 
-|Layout collection|X|||X|| 
+|Layout collection|X||||| 
 |Layout item|X|X|||X| 
 |Widgets of a layout|X|||X|| 
-|Widget collection|X|||X|| 
+|Widget collection|X||||| 
 |Widget item|X|X|||X| 
 |User collection|X|||X|| 
 |User item|X|X|||X| 
-|Sets of a user|X||||| 
-|Layouts of a user|X||||| 
-|Widgets of a user|X||||| 
+|Sets of a user|X|||X|| 
+|Layouts of a user|X|||X|| 
+|Widgets of a user|X|||X|| 
 
 
 ## API design
