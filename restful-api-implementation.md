@@ -213,8 +213,8 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Api implementation|Jarkko Kotaniemi|10 hours| 
+|Wiki updates|Jarkko Kotaniemi|0.5 hours| 
 |||| 
 |||| 
 
