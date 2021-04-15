@@ -75,7 +75,19 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
-
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Set collection|X||||| 
+|Set item|X|X|||X| 
+|Layout collection|X||||| 
+|Layout item|X|X|||X|  
+|Widget collection|X||||| 
+|Widget item|X|X|||X| 
+|User collection|X|||X|| 
+|User item|X|X|||X| 
+|Sets of a user|X|||X|| 
+|Layouts of a user|X|||X|| 
+|Widgets of a user|X|||X|| 
 
 
 ## Resources implementation
