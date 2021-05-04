@@ -215,7 +215,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |:------: |:----------:|:----------------:|
 |Api implementation|Jarkko Kotaniemi|10 hours| 
 |Wiki updates|Jarkko Kotaniemi|0.5 hours| 
-|||| 
+|Api implementation|Vili Tiinanen|16 hours| 
 |||| 
 
 
