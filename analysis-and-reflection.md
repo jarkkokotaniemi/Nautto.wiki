@@ -118,6 +118,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
+
 Redesign the API. Currently it is very unintuitive.
 
 
@@ -157,6 +158,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+
 Design was the most deceptively hard. We thought it might be easy but it had long lasting consequences in the end.
 
 
