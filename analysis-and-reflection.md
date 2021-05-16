@@ -78,6 +78,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+Add authorization for resources. Add ways to actually see the sets and layouts.
+
 
 
 ## Lessons learnt
@@ -116,7 +118,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-
+Redesign the API. Currently it is very unintuitive.
 
 
 ## Comments about the project
@@ -155,7 +157,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
-
+Design was the most deceptively hard. We thought it might be easy but it had long lasting consequences in the end.
 
 
 ## Comments about the course
@@ -198,7 +200,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Wiki|Jarkko Kotaniemi|0.5 hours| 
 |||| 
 |||| 
 |||| 
