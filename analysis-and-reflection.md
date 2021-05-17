@@ -202,7 +202,7 @@ The amount of work was pretty big and being forced to use hypermedia made the de
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Wiki|Jarkko Kotaniemi|0.5 hours| 
+|Wiki|Jarkko Kotaniemi|1 hour| 
 |||| 
 |||| 
 |||| 
