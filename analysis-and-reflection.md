@@ -78,8 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
-Add authorization for resources. Add ways to actually see the sets and layouts.
-
+Add authorization for resources because it would allow us to manage the data in a more user centric manner. Add ways to actually see the sets and layouts as it was in our plans from the beginning so it we would have been eager to see it work properly. 
 
 
 ## Lessons learnt
@@ -119,7 +118,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
-Redesign the API. Currently it is very unintuitive.
+Restructure the API. Currently it is very unintuitive. Tune our state transitions to be better because there are dead ends in the hypermedia link relations.
 
 
 ## Comments about the project
