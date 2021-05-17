@@ -198,6 +198,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+The amount of work was pretty big and being forced to use hypermedia made the design and implementation more difficult. In the end though to create an API is a lot work if one doesn't have previous experience.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
